@@ -1,6 +1,7 @@
 ## Hi Im Nazril A`rafiz Zaka
 
-![wallpaper](img/dewa.gif)
+<!-- ![wallpaper](img/dewa.gif) -->
+<img src="img/dewa.gif" width="100%" alt="banner">
 
 <!--
 **NazrilZaka/NazrilZaka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
