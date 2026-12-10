@@ -1,8 +1,4 @@
-## Hi Im Nazril A`rafiz Zaka
-
-<!-- ![wallpaper](img/dewa.gif) -->
 <img src="img/dewa.gif" width="100%" alt="banner">
-
 
 ### About Me
 Hello! My name is Nazril Arafiz Zaka. I am from Indonesia, and I am currently a university student majoring in Information Technology.<br><br>Personal Information:<br>• Full Name: Nazril Arafiz Zaka<br>• Country: Indonesia<br>• Nationality: Indonesian<br>• Field of Study: Information Technology
@@ -23,6 +19,3 @@ Hello! My name is Nazril Arafiz Zaka. I am from Indonesia, and I am currently a 
 ![](https://github-profile-trophy.vercel.app/?username=NazrilZaka&theme=dark&no-frame=true&no-bg=true&margin-w=4) -->
 
 ---
-[![](https://komarev.com/ghpvc/?username=NazrilZaka&icon=0&color=2)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
