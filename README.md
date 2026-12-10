@@ -1,7 +1,7 @@
 <img src="img/dewa.gif" width="100%" alt="banner">
 
 ## About Me
-Hi! I'm **Nazril Arafiz Zaka**, an Information Technology student from Indonesia. Currently exploring web development and building projects with JavaScript, Python, and Dart.
+Hi! I'm **Nazril Arafiz Zaka**, an Information Technology student from Indonesia. Currently exploring web development and building projects with JavaScript, Python.
 
 ## Socials
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/nzrilzaka_)
